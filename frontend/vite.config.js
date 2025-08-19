@@ -4,6 +4,7 @@ import path from "path";
 
 export default defineConfig({
   plugins: [react()],
+  base: process.env.BITE_BASE_PATH || "/ProgessOn"
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
