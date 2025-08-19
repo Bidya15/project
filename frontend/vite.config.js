@@ -4,7 +4,7 @@ import path from "path";
 
 export default defineConfig({
   plugins: [react()],
-  base: process.env.VITE_BASE_PATH || "/math01",
+  base: process.env.VITE_BASE_PATH || "/project01",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
